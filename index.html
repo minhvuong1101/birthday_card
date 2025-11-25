@@ -5,8 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chúc Mừng Sinh Nhật!</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
+
+    <div id="overlay">
+        <div class="overlay-content">
+            <h1>Có một món quà cho bạn!</h1>
+            <button id="openBtn" class="glow-button">
+                🎁 Nhấn để mở ngay
+            </button>
+            <p class="guide-text">(Nhớ bật loa lên nhé 🔊)</p>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="hpbd.mp3" type="audio/mpeg">
+    </audio>
 
     <div class="card-container">
         <div class="image-area">
@@ -14,7 +29,7 @@
         </div>
 
         <div class="text-area">
-            <h1 id="fullname" class="gradient-text">Tên người nhận</h1>
+            <h1 id="fullname" class="gradient-text">...</h1>
             
             <div class="age-info">
                 🎂 Sinh nhật: <span id="birthdate">...</span> 
@@ -27,7 +42,6 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    
     <script src="script.js"></script>
 </body>
 </html>
